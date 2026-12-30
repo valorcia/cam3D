@@ -18,3 +18,6 @@ third_party/build/
 frontend/tests/screenshots/
 frontend/next-env.d.ts
 *.tsbuildinfo
+
+# Radar IA Google (local reports and keys)
+radar-ia-google/
